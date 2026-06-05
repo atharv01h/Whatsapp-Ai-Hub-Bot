@@ -1,0 +1,43 @@
+# WhatsApp AI Hub — Git Ignore
+
+# Node
+node_modules/
+npm-debug.log*
+.npm
+
+# Build
+dist/
+build/
+.vite/
+
+# Java / Maven
+backend/target/
+backend/*.class
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/.mvn/
+
+# Data (local SQLite and sessions)
+backend/data/
+whatsapp-service/data/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
